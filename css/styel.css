@@ -1,0 +1,270 @@
+body{
+    scroll-behavior: smooth;
+
+}
+.navbar {
+position:fixed;
+top: 0;
+left: 0;
+right: 0;
+z-index: 999;
+background-color: #FFF2EB;
+}
+
+nav img{
+      transition: all 1s ;
+}
+nav img:hover{
+transform: scale(1.2);
+margin: 0 20px;
+
+
+}
+#navbarNav a{
+background-color:#C5B0CD ;
+  transition: all 2s ;
+
+
+}
+#navbarNav a:hover{
+ background-color:#FF90BB ;
+ transform: scale(1.2);
+}
+nav button{
+    background-color:#C5B0CD;
+      transition: all 1s ;
+
+}
+nav button:hover{
+ background-color:#FFC1DA;
+
+ transform: scale(1.2);
+}
+
+header #how .container{
+min-height: 100vh;
+padding-top:150px;
+}
+.container button{
+  
+border-radius: 15px;
+border: 3px solid rgb(222, 109, 68);
+color:  rgb(222, 109, 68);
+font-weight: 700;
+
+
+ transition: all 1s ;
+
+}
+
+.container button:hover{
+   background-color:#FFC1DA ;
+
+ transform: scale(1.2);
+ color:black;
+ padding: 5PX;
+}
+
+header .image{
+  width: 50px;
+  border-radius: 50%;
+    transition: all 1s ;
+}
+
+header .dv1{
+  position: absolute;
+  top:0;
+  left: 0;
+  
+}
+header .dv2{
+  position: absolute;
+ 
+  top:0;
+  left: 35px;
+}
+header .dv3{
+  position: absolute;
+  top:0;
+  left: 70px;
+}
+header .dv4{
+  position: absolute;
+  top:0;
+  left: 110px;
+  
+}
+
+header .dv1:hover{
+  transform: scale(1.2);
+}
+
+header .dv2:hover{
+  transform: scale(1.2);
+}
+
+header .dv3:hover{
+  transform: scale(1.2);
+}
+
+header .dv4:hover{
+  transform: scale(1.2);
+}
+header .all-dv1{
+      transition: all 1s ;
+
+}
+header .all-dv1:hover{
+  transform: scale(1.2);
+  rotate: 3deg;
+
+}
+header .item2{
+        transition: all 1s ;
+}
+header .item2:hover{
+       transform: scale(1.2);
+       padding-top: 20px;
+           rotate: 5deg;
+
+}
+
+header .item1{
+        transition: all 1s ;
+}
+header .item1:hover{
+       transform: scale(1.2);
+       margin-bottom: 50px;
+    rotate: 5deg;
+}
+
+
+#meals .image:hover{
+
+box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+
+}
+#meals .titel-meals{
+  /* background-color: aqua; */
+  width: 60%;
+margin: auto;
+}
+#meals .content-meals:hover{
+  rotate: 3deg;
+}
+#meals .titel-meals:hover{
+  rotate: 3deg;
+}
+/* ----------start omnifood-------------------------------------- */
+#omnifood{
+background-color: #60a9962d;
+
+ transition: all 1s ;
+}
+#omnifood .dv1:hover{
+   transform: scale(1.2);
+}
+
+#omnifood .dv2:hover{
+   transform: scale(1.2);
+}
+#omnifood .dv3:hover{
+   transform: scale(1.2);
+}
+/* ----------start  testimonials-------------------------------------- */
+
+#testimonials{
+  background-color: rgba(191, 236, 255, 0.485);
+
+ transition: all 1s ;
+}
+#testimonials .dv1:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv2:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv3:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv4:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv5:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv6:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv7:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv8:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv9:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv10:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv11:hover{
+   transform: scale(1.2);
+}
+#testimonials .dv12:hover{
+   transform: scale(1.2);
+}
+ #testimonials .image img{
+height: 150px;
+width: 150px;
+/* border-radius: 80%; */
+} 
+#testimonials .contact-testimonials img{
+  width: 100%;
+}
+#testimonials .item1:hover{
+   transform: scale(1.2);
+ 
+}
+#testimonials .item2:hover{
+   transform: scale(1.2);
+ 
+
+}
+#testimonials .item3:hover{
+   transform: scale(1.2);
+
+
+}
+#testimonials .item4:hover{
+   transform: scale(1.2);
+ 
+
+}
+/* ------------------------------footer---------------------- */
+footer{
+  background-color: #777c7f3b;
+  height: 60vh;
+ margin: auto;
+ padding-top: 120px;
+
+ transition: all 1s ; 
+}
+footer .dv1:hover{
+   transform: scale(1.2);
+}
+footer .dv2:hover{
+   transform: scale(1.2);
+}
+footer .dv3:hover{
+   transform: scale(1.2);
+}
+footer .dv4:hover{
+   transform: scale(1.2);
+}
+footer .dv5:hover{
+   transform: scale(1.2);
+}
+
+
+
